@@ -4,6 +4,14 @@ Aplicativo mobile Expo/React Native do sistema de vistorias EN.
 
 Este repositório contém somente o app mobile. O painel Web/API fica em outro repositório.
 
+Para a equipe de T.I. implementar em outro servidor, leia primeiro:
+
+```text
+docs/IMPLEMENTACAO.md
+```
+
+Ele explica o passo a passo do app, Firebase, EAS, API, variáveis e o que muda se a empresa usar outro banco ou outra hospedagem.
+
 O projeto foi feito para trabalhar com **Expo/EAS**, **Vercel** e **Supabase**:
 
 - Expo/EAS gera o aplicativo Android e publica atualizações OTA.
