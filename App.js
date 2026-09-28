@@ -1,4 +1,4 @@
-﻿import 'react-native-url-polyfill/auto';
+import 'react-native-url-polyfill/auto';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Ionicons } from '@expo/vector-icons';
 import Constants from 'expo-constants';
@@ -2742,7 +2742,7 @@ function NotificationsModal({ visible, notifications, onClose, onClear, onOpenIn
             <View style={styles.notificationEmptyBox}>
               <Ionicons name="notifications-outline" size={30} color="#0b74de" />
               <Text style={styles.emptyTitle}>Nenhuma notificação recebida</Text>
-              <Text style={styles.emptyText}>Quando houver aprovação, reprovação ou aviso da vistoria, ele aparece aqui.</Text>
+              <Text style={styles.emptyText}>Quando houver aprovação, reprovação ou aviso da vistoria, aparecerá aqui.</Text>
             </View>
           ) : (
             <ScrollView style={styles.notificationList}>

@@ -7,13 +7,25 @@
       "android": {
         "buildType": "apk"
       },
-      "channel": "preview"
+      "channel": "preview",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://decamservice.com/vistorias-api",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzkwNjIzMjU1LCJleHAiOjE5NDgzMDMyNTV9.Cjv2nFUdjuKiNROj28PpTore98cKedZ8iaw8Ifw3KdE",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzkwNjIzMjU1LCJleHAiOjE5NDgzMDMyNTV9.Cjv2nFUdjuKiNROj28PpTore98cKedZ8iaw8Ifw3KdE",
+        "EXPO_PUBLIC_WEB_API_URL": "https://decamservice.com/vistorias"
+      }
     },
     "production": {
       "android": {
         "buildType": "app-bundle"
       },
-      "channel": "production"
+      "channel": "production",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://decamservice.com/vistorias-api",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzkwNjIzMjU1LCJleHAiOjE5NDgzMDMyNTV9.Cjv2nFUdjuKiNROj28PpTore98cKedZ8iaw8Ifw3KdE",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzkwNjIzMjU1LCJleHAiOjE5NDgzMDMyNTV9.Cjv2nFUdjuKiNROj28PpTore98cKedZ8iaw8Ifw3KdE",
+        "EXPO_PUBLIC_WEB_API_URL": "https://decamservice.com/vistorias"
+      }
     }
   }
 }
