@@ -91,7 +91,7 @@ const DEFAULT_CHECKLIST_MODEL_VERSION = {
   app_fields: [
     { id: 'driver_name', label: 'Nome do motorista', field_type: 'driver', required: true, active: true, show_in_app: true, show_in_pdf: true, order: 1 },
     { id: 'truck_plate', label: 'Placa cavalo', field_type: 'truck_plate', required: true, active: true, show_in_app: true, show_in_pdf: true, order: 2 },
-    { id: 'trailer_plate', label: 'Placa carreta', field_type: 'trailer_plate', required: true, active: true, show_in_app: true, show_in_pdf: true, order: 3 },
+    { id: 'trailer_plate', label: 'Placa carreta', field_type: 'trailer_plate', required: false, active: true, show_in_app: true, show_in_pdf: true, order: 3 },
   ],
 };
 
